@@ -1,0 +1,33 @@
+body {
+  color: rgb(175, 12, 3);
+  background: black;
+  margin: 0px;
+  font-family: "Shadows Into Light", cursive;
+}
+
+header {
+  border-bottom: solid 2px rgb(171, 33, 14);
+  padding: 20px;
+  font-size: 32px;
+  color: rgb(0, 1, 2);
+}
+
+section {
+  background: rgb(211, 12, 12);
+  padding-bottom: 80px;
+  padding-top: 80px;
+  display: flex;
+  justify-content: center;
+}
+
+.chamada-texto {
+  margin-right: 5%;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 20px;
+}
